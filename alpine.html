@@ -165,5 +165,40 @@
   } catch (e) {}
 })();
 </script>
+<script>
+/* GA4: record every booking click as affiliate_click, with partner, village and the inbound utm values. */
+(function () {
+  try {
+    var q = new URLSearchParams(window.location.search);
+    var src = q.get('utm_source') || '(direct)';
+    var camp = q.get('utm_campaign') || '(none)';
+    var cont = q.get('utm_content') || '(none)';
+    function partnerOf(h) {
+      if (h.indexOf('getyourguide.com') !== -1) return 'getyourguide';
+      if (h.indexOf('viator.com') !== -1) return 'viator';
+      if (/tp\.media|tpm\.lv|travelpayouts/.test(h)) return 'travelpayouts';
+      if (h.indexOf('matterhornparadise.ch') !== -1) return 'matterhorn_paradise';
+      return 'other';
+    }
+    document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        if (typeof gtag !== 'function') return;
+        var sec = a.closest('section');
+        var partner = partnerOf(a.href);
+        gtag('event', partner === 'matterhorn_paradise' || partner === 'other' ? 'outbound_info_click' : 'affiliate_click', {
+          partner: partner,
+          village: sec ? sec.id : '(none)',
+          link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80),
+          link_url: a.href.split('?')[0],
+          inbound_source: src,
+          inbound_campaign: camp,
+          inbound_content: cont,
+          transport_type: 'beacon'
+        });
+      });
+    });
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
