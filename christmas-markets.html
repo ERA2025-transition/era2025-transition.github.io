@@ -52,6 +52,79 @@
     <p class="disclosure">Some links on this page are affiliate links. I may earn a small commission if you book, at no extra cost to you. Thank you for supporting Travel Adventures by Eunice.</p>
 <p class="region-note" style="margin:0 0 24px">Jump to: <a href="#heidelberg-rhine-neckar" style="color:var(--gold)">Heidelberg</a> · <a href="#alsace" style="color:var(--gold)">Alsace</a> · <a href="#black-forest" style="color:var(--gold)">Black Forest</a> · <a href="#bavaria" style="color:var(--gold)">Bavaria</a></p>
 
+<!-- 52 Weekends sign-up (Brevo list 15, double opt-in) -->
+<style>
+  .wk52{background:#211a16;border:1.5px solid #d7b25f;border-radius:16px;padding:22px 20px;margin:0 0 28px;text-align:left;color:#f3ebe1}
+  .wk52 .wk-kicker{letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#d7b25f;margin:0 0 8px;font-weight:600}
+  .wk52 h2{font-size:22px;line-height:1.2;margin:0 0 8px;color:#f3ebe1}
+  .wk52 p{font-size:15px;line-height:1.55;color:#c3b4a4;margin:0 0 14px}
+  .wk52 label.wk-l{display:block;font-size:14px;margin:0 0 6px;color:#f3ebe1}
+  .wk52 input[type=email]{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #3a2e26;border-radius:10px;background:#171210;color:#f3ebe1;margin:0 0 12px}
+  .wk52 .wk-consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.5;color:#f3ebe1;margin:0 0 14px}
+  .wk52 .wk-consent input{margin-top:3px;width:18px;height:18px;flex:0 0 auto;accent-color:#d7b25f}
+  .wk52 .wk-consent a{color:#d7b25f}
+  .wk52 button{font:inherit;font-weight:600;font-size:15px;background:#d7b25f;color:#171210;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}
+  .wk52 .wk-fine{font-size:12.5px;color:#c3b4a4;margin:10px 0 0}
+  .wk52 .wk-msg{font-size:14px;margin:12px 0 0;color:#f3ebe1}
+</style>
+<section class="wk52" id="join-52-weekends" aria-labelledby="wk52-h">
+  <p class="wk-kicker">52 Weekends: Europe Beyond the Familiar</p>
+  <h2 id="wk52-h">Make 2027 the year you go.</h2>
+  <p>The markets close soon. Your next weekend doesn't have to wait. Join the Sunday Discovery Letter and we'll send you our free mini-guide, <em>3 Extraordinary Winter Escapes</em>, as soon as it's ready, plus first word when the 52 Weekends winter guide launches in January.</p>
+  <form id="wk52-form" action="https://8463aa5f.sibforms.com/serve/MUIFAPzLRHtA2y89ab_SYi1JzHRgIJxKA_D07F-N7bZc3UsjAivtuEfbU-d4lTcZ3HqVDvVaQddhl35SPhbPWbA7h6mxOCFRFiMENkj2VO5TmXYU0l6hLtvSrCssZXcl3L-RaFaSg0EFRjkZyGYsiWShHfJ4GP0XrUize_k3ja86JDCspePd_8dz-RKsnM0H7uiNJlIqxv1Bh3j4XA==" method="POST" novalidate>
+    <label class="wk-l" for="wk52-email">Your email</label>
+    <input id="wk52-email" name="EMAIL" type="email" required autocomplete="email" placeholder="you@email.com">
+    <div class="wk-consent">
+      <input id="wk52-optin" name="OPT_IN" type="checkbox" value="1" required>
+      <label for="wk52-optin">Yes, send me the Sunday Discovery Letter and the free mini-guide. I agree to receive emails from Travel Adventures by Eunice and to the <a href="/privacy.html">Privacy Policy</a>. Unsubscribe anytime.</label>
+    </div>
+    <div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
+    <input type="hidden" name="locale" value="en">
+    <input type="hidden" name="html_type" value="simple">
+    <input type="hidden" name="UTM_SOURCE" value="">
+    <input type="hidden" name="UTM_MEDIUM" value="">
+    <input type="hidden" name="UTM_CAMPAIGN" value="">
+    <input type="hidden" name="UTM_CONTENT" value="">
+    <input type="hidden" name="SOURCE" value="xmas_page">
+    <input type="hidden" name="LEAD_DAY" value="">
+    <input type="hidden" name="CAMPAIGN" value="weekends2027">
+    <button type="submit">Send me the mini-guide</button>
+    <p class="wk-fine">Free. We'll ask you to confirm your email first.</p>
+    <p class="wk-msg" id="wk52-msg" role="status" aria-live="polite"></p>
+  </form>
+</section>
+<script>
+(function(){
+  var form=document.getElementById('wk52-form'); if(!form) return;
+  var msg=document.getElementById('wk52-msg');
+  var q=new URLSearchParams(window.location.search);
+  ['UTM_SOURCE','UTM_MEDIUM','UTM_CAMPAIGN','UTM_CONTENT'].forEach(function(n){var v=q.get(n.toLowerCase()); if(v) form.elements[n].value=v;});
+  var d=new Date(),p=function(n){return (n<10?'0':'')+n;};
+  form.elements['LEAD_DAY'].value=d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());
+  var live=(form.getAttribute('action')||'').trim()!=='';
+  if(!live){var b=form.querySelector('button');b.disabled=true;b.textContent='Sign-ups open shortly';form.addEventListener('submit',function(e){e.preventDefault();});return;}
+  var sent=false;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=form.elements['EMAIL'], optin=form.elements['OPT_IN'];
+    if(!email.value||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value)){msg.textContent='Please enter a valid email address.';return;}
+    if(!optin.checked){msg.textContent='Please tick the box to confirm you would like our emails.';return;}
+    if(sent) return; sent=true;
+    var fd=new FormData(form), body=new URLSearchParams();
+    fd.forEach(function(v,k){ if(v!=='' || k==='email_address_check') body.append(k,v); });
+    var posted=false;
+    var done=function(){ form.querySelector('button').disabled=true; msg.textContent='Almost there. Check your inbox and click the link to confirm your place on the 52 Weekends list.'; };
+    var go=function(){ if(posted) return; posted=true; fetch(form.getAttribute('action'),{method:'POST',mode:'no-cors',body:body}).then(done,done); };
+    if(typeof gtag==='function'){
+      gtag('event','sign_up',{method:'52weekends_xmas_page'});
+      gtag('event','generate_lead',{method:'52weekends_xmas_page',currency:'USD',value:0,event_callback:go});
+      setTimeout(go,800);
+    } else { go(); }
+  });
+})();
+</script>
+<!-- /52 Weekends sign-up -->
+
     <section class="region" id="heidelberg-rhine-neckar">
       <h2>Heidelberg &amp; Rhine-Neckar</h2>
       <p class="region-note">Five Christmas markets from one cozy base: Heidelberg, Schwetzingen, Speyer, Mannheim and Weinheim. Stay in one place and reach all of them without changing hotels every night.</p>
