@@ -64,8 +64,6 @@
     <hr class="rule">
     <div class="tag">Culture &middot; Food &middot; Lifestyle</div>
     <p class="sub">Sharing the stories, flavors &amp; places that make me fall in love with the world.<br>Travel deeper, not just farther &middot; Based in Spain 🇪🇸</p>
-    <p id="wk52-confirmed" style="display:none;margin:18px 0 0;padding:12px 14px;border-radius:12px;background:#F3ECE4;border:1px solid #A96D30;font-size:14px;color:#453C34">You're confirmed. Welcome to 52 Weekends. Watch your inbox on Sunday.</p>
-    <script>if(new URLSearchParams(location.search).get('confirmed')==='52weekends'){document.getElementById('wk52-confirmed').style.display='block';if(typeof gtag==='function')gtag('event','newsletter_confirmed',{method:'52weekends'});}</script>
     <div style="margin-top:26px"><!-- 52 Weekends sign-up (Brevo list 15, double opt-in) -->
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Poppins:wght@400;500;600&display=swap');
@@ -108,6 +106,7 @@
     <p class="wk-msg" id="wk52-msg" role="status" aria-live="polite"></p>
   </form>
 </section>
+<script>(function(){if(new URLSearchParams(location.search).get('confirmed')!=='52weekends')return;var b=document.getElementById('join-52-weekends');if(!b)return;b.innerHTML='<p class="wk-kicker">52 Weekends: Europe Beyond the Familiar</p><h2>You\'re in. Welcome to 52 Weekends.</h2><p>Thank you for confirming. Your free mini-guide, <em>3 Extraordinary Winter Escapes</em>, will land in your inbox as soon as it\'s ready. You\'ll also hear first when the 52 Weekends winter guide launches in January.</p><p class="wk-fine">Can\'t see our emails? Check your Promotions tab and move us to your inbox.</p>';b.scrollIntoView({block:'center'});if(typeof gtag==='function')gtag('event','newsletter_confirmed',{method:'52weekends'});})();</script>
 <script>
 (function(){
   var form=document.getElementById('wk52-form'); if(!form) return;
