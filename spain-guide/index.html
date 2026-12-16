@@ -18,14 +18,14 @@
 <meta property="og:type" content="website">
 <style>
   :root{
-    --red:#C8102E;
-    --red-deep:#9E0C24;
-    --ink:#14110F;
-    --muted:#5C534D;
-    --cream:#FBF7F2;
-    --sand:#F1E9DF;
-    --line:#E2D6C8;
-    --gold:#C8891B;
+    --red:#001626;
+    --red-deep:#001626;
+    --ink:#001626;
+    --muted:#4A5663;
+    --cream:#F4EEE6;
+    --sand:#F4EEE6;
+    --line:#E2D6C9;
+    --gold:#A96D30;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -36,18 +36,18 @@
     -webkit-font-smoothing:antialiased;
   }
   .wrap{width:min(720px,92vw);margin-inline:auto}
-  h1,h2,h3,.ui{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  h1,h2,h3,.ui{font-family:Montserrat,system-ui,sans-serif}
 
   /* nav */
   nav{border-bottom:1px solid var(--line);background:var(--cream);position:sticky;top:0;z-index:10}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-  .brand{font:700 14px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+  .brand{font:700 14px/1 Montserrat,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
   .brand span{color:var(--red)}
-  .navlink{font:600 13px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--red);text-decoration:none;letter-spacing:.04em}
+  .navlink{font:600 13px/1 Montserrat,system-ui,sans-serif;color:var(--red);text-decoration:none;letter-spacing:.04em}
 
   /* hero */
   header{padding:64px 0 48px;text-align:center;background:linear-gradient(180deg,var(--sand),var(--cream))}
-  .kicker{font:700 12px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:22px}
+  .kicker{font:700 12px/1 Montserrat,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:22px}
   h1{font-size:clamp(38px,8vw,66px);line-height:1.02;font-weight:800;letter-spacing:-.02em}
   h1 em{font-style:normal;color:var(--red)}
   .sub{margin:22px auto 0;max-width:34em;font-size:19px;color:var(--muted)}
@@ -56,7 +56,7 @@
   /* buttons */
   .btn{
     display:inline-block;background:var(--red);color:#fff;text-decoration:none;
-    font:700 16px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.02em;
+    font:700 16px/1 Montserrat,system-ui,sans-serif;letter-spacing:.02em;
     padding:17px 34px;border-radius:2px;border:0;cursor:pointer;
     transition:background .15s ease,transform .15s ease;
   }
@@ -72,15 +72,15 @@
   /* form card */
   #get{background:var(--sand)}
   .card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:34px;box-shadow:0 1px 0 rgba(20,17,15,.04)}
-  label{display:block;font:600 13px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  label{display:block;font:600 13px/1 Montserrat,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
   input[type=email]{
     width:100%;padding:15px 14px;border:1px solid var(--line);border-radius:2px;
-    font:400 17px/1.2 Georgia,serif;background:var(--cream);color:var(--ink);
+    font:400 17px/1.2 'Crimson Text',Georgia,serif;background:var(--cream);color:var(--ink);
   }
   input[type=email]:focus{outline:2px solid var(--red);outline-offset:1px;background:#fff}
   .consent{display:flex;gap:11px;align-items:flex-start;margin:20px 0 24px}
   .consent input{margin-top:4px;width:17px;height:17px;accent-color:var(--red);flex:none}
-  .consent label{text-transform:none;letter-spacing:0;font:400 14px/1.5 Georgia,serif;color:var(--muted);margin:0}
+  .consent label{text-transform:none;letter-spacing:0;font:400 14px/1.5 'Crimson Text',Georgia,serif;color:var(--muted);margin:0}
   .consent a{color:var(--red)}
   .finePrint{margin-top:16px;font-size:13.5px;color:var(--muted);text-align:center}
 
@@ -88,31 +88,36 @@
   ul.inside{list-style:none;display:grid;gap:16px}
   ul.inside li{padding-left:28px;position:relative}
   ul.inside li::before{content:"🔴";position:absolute;left:0;top:2px;font-size:13px}
-  ul.inside b{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px}
+  ul.inside b{font-family:Montserrat,system-ui,sans-serif;font-size:16px}
 
   /* routes */
   .routes{display:grid;gap:2px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden}
   .route{background:var(--cream);padding:22px 24px}
-  .route .num{font:800 12px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--red);letter-spacing:.16em;margin-bottom:9px}
+  .route .num{font:800 12px/1 Montserrat,system-ui,sans-serif;color:var(--red);letter-spacing:.16em;margin-bottom:9px}
   .route .path{font-size:15px;color:var(--muted);font-style:italic;margin-bottom:9px}
   .route p{font-size:15.5px}
 
   /* hack */
   .hack{background:var(--ink);color:var(--cream);border-radius:4px;padding:34px}
   .hack h2{color:#fff;margin-bottom:14px}
-  .hack p{color:#D9D0C8;margin-bottom:14px}
+  .hack p{color:#D8CBBB;margin-bottom:14px}
   .hack strong{color:#fff}
-  .hack .tag{font:800 12px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.22em;color:var(--red);margin-bottom:14px}
+  .hack .tag{font:800 12px/1 Montserrat,system-ui,sans-serif;letter-spacing:.22em;color:var(--red);margin-bottom:14px}
 
   /* footer */
   footer{padding:44px 0 60px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);text-align:center}
   footer a{color:var(--red)}
-  footer .links{margin-bottom:18px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:600;font-size:13px}
+  footer .links{margin-bottom:18px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-family:Montserrat,system-ui,sans-serif;font-weight:600;font-size:13px}
   footer .addr{margin-top:14px;line-height:1.5}
   .disclosure{margin-top:18px;font-style:italic;max-width:36em;margin-inline:auto}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+<!-- shared nav -->
+<div class="tae-nav"><nav aria-label="Main"><a class="tae-brand" href="/"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,1 23,17 20,20 17,17" fill="#A96D30"/><polygon points="39,20 23,23 20,20 23,17" fill="#C8894A"/><polygon points="20,39 17,23 20,20 23,23" fill="#A96D30"/><polygon points="1,20 17,17 20,20 17,23" fill="#C8894A"/><circle cx="20" cy="20" r="2.4" fill="#E2D6C9"/></svg><span><span class="tae-b1">TRAVEL ADVENTURES</span><span class="tae-b2">by Eunice</span></span></a><div class="tae-links"><a href="/#weekends">52 Weekends</a><a href="/#destinations">Destinations</a><a href="/deals.html">Deals</a><a class="tae-pill" href="/#letter">Join the launch list</a></div></nav></div>
+
 
 <nav>
   <div class="wrap">
@@ -218,21 +223,7 @@
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <div class="links">
-      <a href="/privacy.html">Privacy Policy</a>
-      <a href="https://rosadomgmtsolutions.com/terms">Terms</a>
-      <a href="https://rosadomgmtsolutions.com/accessibility">Accessibility</a>
-    </div>
-    <p class="disclosure">Some links are affiliate links. I may earn a small commission at no extra cost to you. Thank you for supporting Travel Adventures by Eunice.</p>
-    <p class="addr">
-      <strong>Travel Adventures by Eunice</strong><br>
-      Rosado Management Solutions Inc.<br>
-      30 N Gould St, Suite R, Sheridan, WY 82801, USA
-    </p>
-  </div>
-</footer>
+
 
 
 <script>
@@ -250,7 +241,7 @@
              btn.textContent = 'Signups open shortly'; }
     var note = document.createElement('p');
     note.className = 'finePrint';
-    note.style.color = '#9E0C24';
+    note.style.color = '#001626';
     note.textContent = 'Signups open in a moment. Nothing is being collected yet.';
     form.parentNode.insertBefore(note, form.nextSibling);
     form.addEventListener('submit', function(e){ e.preventDefault(); });
@@ -316,5 +307,7 @@
   });
 })();
 </script>
+<!-- shared footer -->
+<footer class="tae-footer"><div class="tae-fwrap"><div class="tae-frow"><div class="tae-fbrand"><span class="tae-b1">TRAVEL ADVENTURES</span><span class="tae-tag">EXPLORE MORE. EXPERIENCE MORE.</span></div><div class="tae-fcols"><div><span class="tae-fh">EXPLORE</span><a href="/#weekends">52 Weekends</a><a href="/deals.html">Travel deals</a><a href="/#destinations">Destinations</a><a href="/#letter">Launch list</a></div><div><span class="tae-fh">LEGAL</span><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/#disclosure">Affiliate Disclosure</a></div></div></div><p>Some links on this site are affiliate links. If you book through them, I may earn a commission at no extra cost to you. Prices, dates and availability can change, so check them with the provider before you book.</p><p class="tae-small">&copy; 2026 Travel Adventures by Eunice, a brand of Rosado Management Solutions Inc., 30 N Gould St, Suite R, Sheridan, WY 82801, USA.</p></div></footer>
 </body>
 </html>

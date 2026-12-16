@@ -5,45 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The 9-to-5 Escape Checklist — Travel Adventures by Eunice</title>
 <meta name="description" content="The free one-page checklist to leave the cubicle on purpose: the skill, the runway, the side income, the clean exit.">
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{--cream:#faf6ef;--ink:#241d18;--mut:#6d6258;--gold:#c79a5c;--red:#c72a2a;--line:#e6ddcf}
+  :root{--cream:#F4EEE6;--ink:#001626;--mut:#4A5663;--gold:#A96D30;--red:#001626;--line:#E2D6C9}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:'Inter',sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55}
+  body{font-family:Montserrat,sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55}
   .wrap{max-width:560px;margin:0 auto;padding:0 22px 60px}
   .hero{position:relative;height:42vh;min-height:290px;max-height:420px;overflow:hidden;border-radius:0 0 26px 26px}
   .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:brightness(.8)}
   .hero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,.25),rgba(20,16,12,.64))}
-  .hero .ey{position:absolute;left:24px;bottom:74px;color:#eadfd2;font-size:12px;letter-spacing:3px;text-transform:uppercase}
-  .hero h1{position:absolute;left:22px;right:22px;bottom:26px;color:#fff;font-family:'Lora',serif;font-style:italic;font-weight:600;font-size:36px;line-height:1.05}
+  .hero .ey{position:absolute;left:24px;bottom:74px;color:#E2D6C9;font-size:12px;letter-spacing:3px;text-transform:uppercase}
+  .hero h1{position:absolute;left:22px;right:22px;bottom:26px;color:#fff;font-family:'Crimson Text',serif;font-style:italic;font-weight:600;font-size:36px;line-height:1.05}
   .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-left:6px}
-  .lead{font-family:'Lora',serif;font-size:20px;margin:26px 2px 4px;line-height:1.4}
+  .lead{font-family:'Crimson Text',serif;font-size:20px;margin:26px 2px 4px;line-height:1.4}
   .sub{color:var(--mut);font-size:15.5px;margin:8px 2px 22px}
   .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 20px;box-shadow:0 10px 30px rgba(120,90,50,.07)}
-  .card h2{font-family:'Lora',serif;font-style:italic;font-weight:600;font-size:22px;margin-bottom:4px}
+  .card h2{font-family:'Crimson Text',serif;font-style:italic;font-weight:600;font-size:22px;margin-bottom:4px}
   .card p.small{color:var(--mut);font-size:14px;margin-bottom:16px}
   form{display:flex;flex-direction:column;gap:11px}
-  input[type=email]{padding:15px 16px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;font-family:inherit;background:#fdfbf7}
+  input[type=email]{padding:15px 16px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;font-family:inherit;background:#F4EEE6}
   input[type=email]:focus{outline:none;border-color:var(--gold)}
-  button{background:var(--ink);color:#fdfbf7;border:0;border-radius:12px;padding:16px;font-size:16px;font-weight:600;font-family:inherit;cursor:pointer}
+  button{background:var(--ink);color:#F4EEE6;border:0;border-radius:12px;padding:16px;font-size:16px;font-weight:600;font-family:inherit;cursor:pointer}
   .fine{color:var(--mut);font-size:12px;text-align:center;margin-top:4px;line-height:1.5}
   .fine a{color:var(--gold);text-decoration:underline}
   .inside{margin:30px 2px 0}
-  .inside h3{font-family:'Lora',serif;font-style:italic;font-size:19px;margin-bottom:12px}
+  .inside h3{font-family:'Crimson Text',serif;font-style:italic;font-size:19px;margin-bottom:12px}
   .inside ul{list-style:none}
-  .inside li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;color:#3c342c;display:flex;gap:10px}
-  .inside li b{color:var(--gold);font-family:'Lora',serif}
+  .inside li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;color:#2C3A47;display:flex;gap:10px}
+  .inside li b{color:var(--gold);font-family:'Crimson Text',serif}
   .foot{text-align:center;margin-top:34px;color:var(--mut);font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
   #guide{display:none}
   #guide .g{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 22px;margin-top:14px}
-  #guide h2{font-family:'Lora',serif;font-style:italic;font-size:23px;margin-bottom:6px}
+  #guide h2{font-family:'Crimson Text',serif;font-style:italic;font-size:23px;margin-bottom:6px}
   #guide .sec{padding:12px 0;border-bottom:1px solid var(--line)}
-  #guide .sec b{font-family:'Lora',serif;font-size:16px}
+  #guide .sec b{font-family:'Crimson Text',serif;font-size:16px}
   #guide .sec p{color:var(--mut);font-size:14px;margin-top:5px;padding-left:16px;position:relative}
   #guide .sec p::before{content:"\2610";position:absolute;left:-2px;color:var(--gold)}
 </style>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+<!-- shared nav -->
+<div class="tae-nav"><nav aria-label="Main"><a class="tae-brand" href="/"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,1 23,17 20,20 17,17" fill="#A96D30"/><polygon points="39,20 23,23 20,20 23,17" fill="#C8894A"/><polygon points="20,39 17,23 20,20 23,23" fill="#A96D30"/><polygon points="1,20 17,17 20,20 17,23" fill="#C8894A"/><circle cx="20" cy="20" r="2.4" fill="#E2D6C9"/></svg><span><span class="tae-b1">TRAVEL ADVENTURES</span><span class="tae-b2">by Eunice</span></span></a><div class="tae-links"><a href="/#weekends">52 Weekends</a><a href="/#destinations">Destinations</a><a href="/deals.html">Deals</a><a class="tae-pill" href="/#letter">Join the launch list</a></div></nav></div>
+
   <div class="hero">
     <img src="https://uploads.postiz.com/FmntoygT0f.jpg" alt="Eunice, unbossed">
     <div class="scrim"></div>
@@ -62,7 +66,7 @@
           <input type="text" name="email_address_check" value="" style="position:absolute;left:-9999px" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="locale" value="en">
           <button type="submit">Send me the checklist &nbsp;&#128073;</button>
-          <div class="fine">By subscribing you agree to receive emails from Travel Adventures by Eunice and to our <a href="/privacy.html">Privacy Policy</a>. Unsubscribe anytime. &#128308;</div>
+          <div class="fine">By subscribing you agree to receive emails from Travel Adventures by Eunice and to our <a href="/privacy.html">Privacy Policy</a>. Unsubscribe anytime. &#637969;</div>
         </form>
         <iframe name="freedom_sink" style="display:none" title="subscribe"></iframe>
       </div>
@@ -78,7 +82,7 @@
     </div>
 
     <div id="guide">
-      <p class="lead">You're in. &#128308;</p>
+      <p class="lead">You're in. &#637969;</p>
       <p class="sub">Check your inbox too, but here it is, right now. Bookmark this page and tick the boxes.</p>
       <div class="g">
         <h2>The 9-to-5 Escape Checklist</h2>
@@ -99,7 +103,7 @@
           <p>Give notice like a pro. No burned bridges.</p>
           <p>Line up your first 30 days: where, what, who.</p></div>
       </div>
-      <p class="sub" style="text-align:center;margin-top:20px">Not a someday. A checklist. &#128308;<br>Follow <b>@traveladventuresbyeunice</b> for the honest version.</p>
+      <p class="sub" style="text-align:center;margin-top:20px">Not a someday. A checklist. &#637969;<br>Follow <b>@traveladventuresbyeunice</b> for the honest version.</p>
     </div>
     <div class="foot">Travel Adventures by Eunice<br><a href="/privacy.html" style="color:inherit;text-decoration:underline">Privacy</a> &nbsp;&middot;&nbsp; <a href="https://rosadomgmtsolutions.com/terms" style="color:inherit;text-decoration:underline">Terms</a> &nbsp;&middot;&nbsp; <a href="https://rosadomgmtsolutions.com/accessibility" style="color:inherit;text-decoration:underline">Accessibility</a></div>
   </div>
@@ -112,5 +116,7 @@
     window.scrollTo({top:0,behavior:'smooth'});
   }
 </script>
+<!-- shared footer -->
+<footer class="tae-footer"><div class="tae-fwrap"><div class="tae-frow"><div class="tae-fbrand"><span class="tae-b1">TRAVEL ADVENTURES</span><span class="tae-tag">EXPLORE MORE. EXPERIENCE MORE.</span></div><div class="tae-fcols"><div><span class="tae-fh">EXPLORE</span><a href="/#weekends">52 Weekends</a><a href="/deals.html">Travel deals</a><a href="/#destinations">Destinations</a><a href="/#letter">Launch list</a></div><div><span class="tae-fh">LEGAL</span><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/#disclosure">Affiliate Disclosure</a></div></div></div><p>Some links on this site are affiliate links. If you book through them, I may earn a commission at no extra cost to you. Prices, dates and availability can change, so check them with the provider before you book.</p><p class="tae-small">&copy; 2026 Travel Adventures by Eunice, a brand of Rosado Management Solutions Inc., 30 N Gould St, Suite R, Sheridan, WY 82801, USA.</p></div></footer>
 </body>
 </html>

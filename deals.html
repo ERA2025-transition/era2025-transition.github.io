@@ -16,17 +16,17 @@
 <meta name="description" content="An honest, city-by-city read on which attraction passes are worth it — not just a list of affiliate links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#F7F1E2;
-    --paper:#FBF7EC;
-    --ink:#241D16;
-    --ink-soft:#4A4033;
-    --red:#C81D2A;
-    --gold:#B8912E;
-    --stone:#EAE0C8;
-    --fade:#8A7A61;
+    --cream:#F4EEE6;
+    --paper:#F4EEE6;
+    --ink:#001626;
+    --ink-soft:#2C3A47;
+    --red:#7A4A1C;
+    --gold:#A96D30;
+    --stone:#E2D6C9;
+    --fade:#4A5663;
     --line:rgba(36,29,22,0.14);
     --line-strong:rgba(36,29,22,0.28);
     --radius:2px;
@@ -39,9 +39,9 @@
     background:var(--cream);
     background-image:
       radial-gradient(ellipse at top left, rgba(184,145,46,0.06), transparent 45%),
-      radial-gradient(ellipse at bottom right, rgba(200,29,42,0.04), transparent 50%);
+      radial-gradient(ellipse at bottom right, rgba(169,109,48,0.04), transparent 50%);
     color:var(--ink);
-    font-family:'Archivo', sans-serif;
+    font-family:Montserrat, sans-serif;
     -webkit-font-smoothing:antialiased;
     line-height:1.5;
   }
@@ -75,7 +75,7 @@
   }
   .back-link:hover{border-bottom-color:var(--fade);}
   .brand{
-    font-family:'Archivo', sans-serif;
+    font-family:Montserrat, sans-serif;
     font-weight:700;
     font-size:12px;
     letter-spacing:0.16em;
@@ -85,7 +85,7 @@
   }
   .brand::before{content:"● ";color:var(--red);}
   h1{
-    font-family:'Fraunces', serif;
+    font-family:'Crimson Text', serif;
     font-weight:600;
     font-style:italic;
     font-size:clamp(34px,6vw,52px);
@@ -116,13 +116,13 @@
     margin-bottom:22px;
   }
   .region-index{
-    font-family:'Fraunces', serif;
+    font-family:'Crimson Text', serif;
     font-style:italic;
     font-size:14px;
     color:var(--gold);
   }
   .region-title{
-    font-family:'Archivo', sans-serif;
+    font-family:Montserrat, sans-serif;
     font-weight:700;
     font-size:12px;
     letter-spacing:0.18em;
@@ -152,7 +152,7 @@
     margin-bottom:10px;
   }
   .city-name{
-    font-family:'Fraunces', serif;
+    font-family:'Crimson Text', serif;
     font-weight:600;
     font-size:24px;
   }
@@ -223,7 +223,7 @@
     display:inline-flex;
     align-items:center;
     gap:8px;
-    font-family:'Archivo', sans-serif;
+    font-family:Montserrat, sans-serif;
     font-weight:600;
     font-size:13.5px;
     text-decoration:none;
@@ -252,7 +252,7 @@
   }
   .compact-row:last-child{border-bottom:none;}
   .compact-row .name{
-    font-family:'Fraunces', serif;
+    font-family:'Crimson Text', serif;
     font-weight:600;
     font-size:17px;
     flex-shrink:0;
@@ -278,7 +278,7 @@
     padding-top:28px;
   }
   .footer-line{
-    font-family:'Fraunces', serif;
+    font-family:'Crimson Text', serif;
     font-style:italic;
     font-size:17px;
     color:var(--ink-soft);
@@ -301,7 +301,7 @@
     border-top:1px solid var(--line);
   }
   .legal-links{
-    font-family:'Fraunces', serif;
+    font-family:'Crimson Text', serif;
     font-size:13px;
     font-weight:700;
     margin-bottom:16px;
@@ -317,7 +317,7 @@
     display:none;
   }
   .legal-disclosure{
-    font-family:'Fraunces', serif;
+    font-family:'Crimson Text', serif;
     font-style:italic;
     font-size:12.5px;
     color:var(--fade);
@@ -345,8 +345,12 @@
     .cta{transition:none;}
   }
 </style>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+<!-- shared nav -->
+<div class="tae-nav"><nav aria-label="Main"><a class="tae-brand" href="/"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,1 23,17 20,20 17,17" fill="#A96D30"/><polygon points="39,20 23,23 20,20 23,17" fill="#C8894A"/><polygon points="20,39 17,23 20,20 23,23" fill="#A96D30"/><polygon points="1,20 17,17 20,20 17,23" fill="#C8894A"/><circle cx="20" cy="20" r="2.4" fill="#E2D6C9"/></svg><span><span class="tae-b1">TRAVEL ADVENTURES</span><span class="tae-b2">by Eunice</span></span></a><div class="tae-links"><a href="/#weekends">52 Weekends</a><a href="/#destinations">Destinations</a><a href="/deals.html">Deals</a><a class="tae-pill" href="/#letter">Join the launch list</a></div></nav></div>
+
 <div class="wrap">
 
   <header>
@@ -392,22 +396,22 @@
   </section>
 
 <!-- Live Deals: verified 2026-12-01 (Travel Tuesday). GetYourGuide Travel Deal Tuesday up to 40% off; Go City BF26 10% off ends Dec 1. Refresh/remove after offers end. -->
-<section style="max-width:760px;margin:24px auto;padding:20px 22px;border:1px solid #e5e5e5;border-radius:14px;background:#fff7ed;font-family:inherit;">
-  <p style="margin:0 0 4px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#b45309;font-weight:700;">Live right now</p>
-  <h2 style="margin:0 0 6px;font-size:22px;line-height:1.2;color:#1a1a1a;">Travel Tuesday deals, verified today</h2>
+<section style="max-width:760px;margin:24px auto;padding:20px 22px;border:1px solid #E2D6C9;border-radius:14px;background:#F4EEE6;font-family:inherit;">
+  <p style="margin:0 0 4px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#A96D30;font-weight:700;">Live right now</p>
+  <h2 style="margin:0 0 6px;font-size:22px;line-height:1.2;color:#001626;">Travel Tuesday deals, verified today</h2>
   <p style="margin:0 0 16px;font-size:15px;color:#444;">I checked each partner's own site today. These are the ones actually running, no invented countdowns.</p>
   <div style="margin:0 0 14px;padding:14px 16px;border-radius:10px;background:#fff;border:1px solid #eee;">
-    <strong style="display:block;font-size:16px;color:#1a1a1a;">GetYourGuide: Travel Deal Tuesday, up to 40% off</strong>
+    <strong style="display:block;font-size:16px;color:#001626;">GetYourGuide: Travel Deal Tuesday, up to 40% off</strong>
     <span style="display:block;margin:4px 0 10px;font-size:14px;color:#555;">GetYourGuide's Travel Deal Tuesday is on, up to 40% off tours, tickets and experiences. No code needed. Discounts vary by activity, so check the price before you book.</span>
-    <a href="https://www.getyourguide.com/c/travel-deal-tuesday/?partner_id=X3GIW5S" rel="nofollow sponsored" style="font-weight:600;color:#b45309;text-decoration:none;">Browse the GetYourGuide sale &rarr;</a>
+    <a href="https://www.getyourguide.com/c/travel-deal-tuesday/?partner_id=X3GIW5S" rel="nofollow sponsored" style="font-weight:600;color:#A96D30;text-decoration:none;">Browse the GetYourGuide sale &rarr;</a>
   </div>
   <div style="margin:0 0 14px;padding:14px 16px;border-radius:10px;background:#fff;border:1px solid #eee;">
-    <strong style="display:block;font-size:16px;color:#1a1a1a;">Go City: 10% off selected passes</strong>
+    <strong style="display:block;font-size:16px;color:#001626;">Go City: 10% off selected passes</strong>
     <span style="display:block;margin:4px 0 10px;font-size:14px;color:#555;">Use code <strong>BF26</strong> at checkout for 10% off selected passes, through Dec 1. It stacks on the city passes below, so it's worth it when the math already pencils out.</span>
-    <a href="https://gocity.tpm.lv/M75LYeMK" rel="nofollow sponsored" style="font-weight:600;color:#b45309;text-decoration:none;">See Go City passes &rarr;</a>
+    <a href="https://gocity.tpm.lv/M75LYeMK" rel="nofollow sponsored" style="font-weight:600;color:#A96D30;text-decoration:none;">See Go City passes &rarr;</a>
   </div>
   <div style="margin:0 0 6px;padding:14px 16px;border-radius:10px;background:#fff;border:1px solid #eee;">
-    <strong style="display:block;font-size:16px;color:#1a1a1a;">New York bonus</strong>
+    <strong style="display:block;font-size:16px;color:#001626;">New York bonus</strong>
     <span style="display:block;margin:4px 0 0;font-size:14px;color:#555;">Buy and activate a New York Explorer Pass and a free Big Bus hop-on-hop-off tour is yours as a bonus choice, through Jan 4, 2027.</span>
   </div>
   <p style="margin:12px 0 0;font-size:12px;color:#888;">Some links are affiliate links. I may earn a small commission at no extra cost to you.</p>
@@ -657,24 +661,7 @@
 
   <div class="rule"></div>
 
-  <footer>
-    <p class="footer-line">If a pass doesn't pencil out, we'll say so. That's the whole point.</p>
-    <a class="footer-back" href="index.html">← Back to Travel Adventures by Eunice</a>
-
-    <div class="legal-block">
-      <nav class="legal-links">
-        <a href="https://era2025-transition.github.io/privacy.html">Privacy Policy</a>
-        <a href="https://rosadomgmtsolutions.com/terms">Terms</a>
-        <a href="https://rosadomgmtsolutions.com/accessibility">Accessibility</a>
-      </nav>
-      <p class="legal-disclosure">Some links are affiliate links. I may earn a small commission at no extra cost to you. Thank you for supporting Travel Adventures by Eunice.</p>
-      <p class="legal-biz">
-        <strong>Travel Adventures by Eunice</strong><br>
-        Rosado Management Solutions Inc.<br>
-        30 N Gould St, Suite R, Sheridan, WY 82801, USA
-      </p>
-    </div>
-  </footer>
+  
 
 </div>
 
@@ -709,5 +696,7 @@
   })();
 </script>
 
+<!-- shared footer -->
+<footer class="tae-footer"><div class="tae-fwrap"><div class="tae-frow"><div class="tae-fbrand"><span class="tae-b1">TRAVEL ADVENTURES</span><span class="tae-tag">EXPLORE MORE. EXPERIENCE MORE.</span></div><div class="tae-fcols"><div><span class="tae-fh">EXPLORE</span><a href="/#weekends">52 Weekends</a><a href="/deals.html">Travel deals</a><a href="/#destinations">Destinations</a><a href="/#letter">Launch list</a></div><div><span class="tae-fh">LEGAL</span><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/#disclosure">Affiliate Disclosure</a></div></div></div><p>Some links on this site are affiliate links. If you book through them, I may earn a commission at no extra cost to you. Prices, dates and availability can change, so check them with the provider before you book.</p><p class="tae-small">&copy; 2026 Travel Adventures by Eunice, a brand of Rosado Management Solutions Inc., 30 N Gould St, Suite R, Sheridan, WY 82801, USA.</p></div></footer>
 </body>
 </html>

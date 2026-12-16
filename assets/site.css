@@ -1,0 +1,45 @@
+/* Travel Adventures by Eunice: shared design system (from the agreed landing page) */
+:root{--navy:#001626;--navy2:#0A2236;--ivory:#F4EEE6;--cream:#E2D6C9;--gold:#D4A26A;--copper:#A96D30;--copperText:#7A4A1C;--ink:#2C3A47;--muted:#4A5663}
+body{font-family:Montserrat,system-ui,sans-serif}
+h1,h2,h3{font-family:'Crimson Text',Georgia,serif}
+
+.tae-nav,.tae-nav nav{background:var(--navy)!important;box-shadow:none}.tae-nav{border-bottom:1px solid rgba(169,109,48,.35);font-family:Montserrat,system-ui,sans-serif;position:relative;z-index:50;width:100%;align-self:stretch}
+.tae-nav nav{max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.tae-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.tae-brand>span{display:flex;flex-direction:column;line-height:1.1;text-align:left}
+.tae-nav .tae-b1,.tae-b1{font-family:Cardo,Georgia,serif;font-size:15px;letter-spacing:.28em;color:#E2D6C9}
+.tae-b2{font-family:'Crimson Text',Georgia,serif;font-style:italic;font-size:14px;color:#D4A26A}
+.tae-links{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.tae-nav a,.tae-links a{color:#E2D6C9!important;text-decoration:none!important;font-size:13px;letter-spacing:.08em;border:0!important;background:none}
+.tae-links a:hover{color:#D4A26A}
+.tae-nav .tae-links a.tae-pill{color:#001626!important;background:#D4A26A!important;padding:10px 16px;border-radius:999px;font-weight:600;letter-spacing:.04em}
+.tae-links a.tae-pill:hover{filter:brightness(1.08);color:#001626}
+
+.tae-footer{background:#000F1B;border-top:1px solid rgba(169,109,48,.4);font-family:Montserrat,system-ui,sans-serif;color:#B8AC9E;width:100%;align-self:stretch;text-align:left;margin:0}
+.tae-fwrap{max-width:1240px;margin:0 auto;padding:44px 24px 32px;display:flex;flex-direction:column;gap:20px}
+.tae-frow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+.tae-fbrand{display:flex;flex-direction:column;gap:8px}
+.tae-tag{font-size:11px;font-weight:600;letter-spacing:.24em;color:#D4A26A}
+.tae-fcols{display:flex;flex-wrap:wrap;gap:44px}
+.tae-fcols div{display:flex;flex-direction:column;gap:9px;font-size:14px}
+.tae-footer a{color:#D4A26A!important;text-decoration:underline}
+.tae-fcols a:hover{color:#E2D6C9}
+.tae-fh{font-size:11px;font-weight:600;letter-spacing:.2em;color:#B8AC9E}
+.tae-footer p{margin:0;font-size:13px;line-height:1.7;max-width:900px;color:#B8AC9E}
+.tae-footer .tae-small{font-size:12px;color:#8F8476}
+@media (max-width:640px){.tae-links{gap:12px}.tae-links a{font-size:12px}}
+
+/* signup box shared look (matches landing page launch-list form) */
+.wk52{font-family:Montserrat,system-ui,sans-serif!important}
+
+/* launch-list box: landing page form card */
+.wk52{background:#F4EEE6!important;border:1px solid #CDBEAC!important;border-radius:18px!important;color:#001626!important;padding:30px 28px!important}
+.wk52 .wk-kicker{color:#7A4A1C!important;font-size:12px!important;letter-spacing:.24em!important}
+.wk52 h2{font-family:'Crimson Text',Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:34px!important;line-height:1.1!important;color:#001626!important}
+.wk52 p,.wk52 .wk-consent,.wk52 label.wk-l{color:#2C3A47!important}
+.wk52 .wk-consent a{color:#7A4A1C!important}
+.wk52 input[type=email]{background:#fff!important;border:1px solid #A99C8C!important;color:#001626!important;border-radius:12px!important}
+.wk52 button{background:#001626!important;color:#F4EEE6!important;border-radius:999px!important;padding:15px 26px!important;font-weight:600!important}
+.wk52 .wk-fine{color:#4A5663!important;opacity:1!important}
+.wk52 .wk-msg{color:#001626!important}
+.deal-badge{white-space:normal!important;max-width:100%;display:inline-block}
