@@ -4,6 +4,7 @@ import { brevo, env, json } from "./_lib/guides.mjs";
 /**
  * Free mini guide sign-up (Three Extraordinary Winter Escapes).
  * Guide delivery and marketing consent are separate choices:
+ *  Templates must carry the Brevo tag "optin" to be used by the DOI API.
  *  - everyone confirms by double opt-in and joins list 17 (mini guide delivery only);
  *  - only people who tick the optional box also join list 15 (52 Weekends emails)
  *    and get WEEKENDS_EMAILS = true.
@@ -12,7 +13,7 @@ import { brevo, env, json } from "./_lib/guides.mjs";
  */
 const LIST_DELIVERY = 17;
 const LIST_WEEKENDS = 15;
-const TPL_DOI_WITH_LIST = 40;
+const TPL_DOI_WITH_LIST = 47;
 const TPL_DOI_GUIDE_ONLY = 46;
 const TPL_DELIVERY = 45;
 const EMAIL_RE = /^[^@\s]{1,64}@[^@\s]{1,255}\.[^@\s]{2,}$/;
