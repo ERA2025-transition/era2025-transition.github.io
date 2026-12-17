@@ -32,7 +32,7 @@ async function unsubscribe(email) {
   });
   if (!res.ok && res.status !== 204) throw new Error(`Brevo unsubscribe ${res.status}: ${await res.text().catch(() => "")}`);
 }
-const page = (title, body) =>
+const htmlPage = (title, body) =>
   new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title}</title></head><body style="margin:0;background:#F4EEE6;font-family:Montserrat,Helvetica,Arial,sans-serif;color:#001626"><div style="max-width:560px;margin:60px auto;padding:32px;background:#fff;border:1px solid #E2D6C9;border-radius:18px"><h1 style="font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:30px;margin:0 0 14px">${title}</h1>${body}<p style="margin:22px 0 0"><a href="/" style="color:#7A4A1C">Back to Travel Adventures by Eunice</a></p></div></body></html>`, { headers: { "content-type": "text/html; charset=utf-8" } });
 const same = (a, b) => {
   const x = Buffer.from(String(a)), y = Buffer.from(String(b));
@@ -76,13 +76,13 @@ export async function GET(request) {
   const email = (url.searchParams.get("e") ?? "").trim().toLowerCase();
   if (url.searchParams.has("unsub")) {
     if (!EMAIL_RE.test(email) || !env("GUIDE_LINK_SECRET") || !same(url.searchParams.get("unsub"), unsubSig(email))) {
-      return page("This link isn&rsquo;t valid", `<p style="line-height:1.7">Please use the link in your email, or write to hello@adventureseunice.com and we&rsquo;ll remove you.</p>`);
+      return htmlPage("This link isn&rsquo;t valid", `<p style="line-height:1.7">Please use the link in your email, or write to hello@adventureseunice.com and we&rsquo;ll remove you.</p>`);
     }
     try { await unsubscribe(email); } catch (e) {
       console.error("miniguide unsubscribe", e);
-      return page("Something went wrong", `<p style="line-height:1.7">Please try again, or write to hello@adventureseunice.com and we&rsquo;ll remove you straight away.</p>`);
+      return htmlPage("Something went wrong", `<p style="line-height:1.7">Please try again, or write to hello@adventureseunice.com and we&rsquo;ll remove you straight away.</p>`);
     }
-    return page("You&rsquo;re unsubscribed", `<p style="line-height:1.7">You won&rsquo;t receive 52 Weekends emails from us any more. Your free guide link keeps working.</p>`);
+    return htmlPage("You&rsquo;re unsubscribed", `<p style="line-height:1.7">You won&rsquo;t receive 52 Weekends emails from us any more. Your free guide link keeps working.</p>`);
   }
   const w = url.searchParams.get("w") === "1" ? 1 : 0;
   const s = url.searchParams.get("s") ?? "";
