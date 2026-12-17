@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Your download - Travel Adventures by Eunice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Montserrat,sans-serif;color:#001626;background:#F4EEE6}
+.dl-wrap{max-width:640px;margin:0 auto;padding:48px 20px 72px}
+.dl-card{background:#fff;border:1px solid #E2D6C9;border-radius:18px;padding:36px 32px}
+.dl-kicker{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.22em;color:#7A4A1C}
+.dl-card h1{margin:0 0 6px;font-family:'Crimson Text',serif;font-style:italic;font-weight:400;font-size:36px;line-height:1.1;color:#001626}
+.dl-title{margin:0 0 22px;font-size:16px;font-weight:600;color:#2C3A47}
+.dl-card p{font-size:15px;line-height:1.7;color:#2C3A47;margin:0 0 14px}
+.dl-files{list-style:none;margin:0 0 22px;padding:0;border-top:1px solid #E2D6C9}
+.dl-files li{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid #E2D6C9;font-size:15px;color:#001626}
+.dl-consent{display:flex;gap:12px;align-items:flex-start;background:#F4EEE6;border-radius:12px;padding:16px 18px;margin:0 0 18px;font-size:14px;line-height:1.6;color:#2C3A47}
+.dl-consent input{width:20px;height:20px;margin-top:2px;flex:0 0 auto;accent-color:#A96D30}
+.dl-btn{font:inherit;font-weight:600;font-size:15px;background:#001626;color:#F4EEE6;border:0;border-radius:999px;padding:14px 26px;cursor:pointer;text-decoration:none;display:inline-block;white-space:nowrap}
+.dl-btn[disabled]{opacity:.4;cursor:not-allowed}
+.dl-btn.alt{background:#fff;color:#001626;border:1px solid #001626}
+.dl-btn.small{padding:10px 18px;font-size:14px}
+.dl-link{font:inherit;background:none;border:0;padding:0;color:#7A4A1C;text-decoration:underline;cursor:pointer;font-size:14px}
+.dl-msg{font-size:14px;color:#7A4A1C;min-height:20px;margin:10px 0 0}
+.dl-cancel{margin-top:28px;padding-top:22px;border-top:1px solid #E2D6C9}
+.dl-cancel h2{margin:0 0 8px;font-family:'Crimson Text',serif;font-weight:600;font-size:22px;color:#001626}
+.dl-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.dl-small{font-size:13px!important;color:#4A5663!important}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<!-- shared nav -->
+<div class="tae-nav"><nav aria-label="Main"><a class="tae-brand" href="/"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,1 23,17 20,20 17,17" fill="#A96D30"/><polygon points="39,20 23,23 20,20 23,17" fill="#C8894A"/><polygon points="20,39 17,23 20,20 23,23" fill="#A96D30"/><polygon points="1,20 17,17 20,20 17,23" fill="#C8894A"/><circle cx="20" cy="20" r="2.4" fill="#E2D6C9"/></svg><span><span class="tae-b1">TRAVEL ADVENTURES</span><span class="tae-b2">by Eunice</span></span></a><div class="tae-links"><a href="/#weekends">52 Weekends</a><a href="/#destinations">Destinations</a><a href="/deals.html">Deals</a><a class="tae-pill" href="/#letter">Join the launch list</a></div></nav></div>
+<div class="tae-page"><div class="dl-wrap"><div class="dl-card" id="card">
+<p class="dl-kicker">YOUR DOWNLOAD</p>
+<h1 id="h">One moment&hellip;</h1>
+<p class="dl-title" id="title"></p>
+<div id="err" hidden><p id="errText"></p><p class="dl-small">Need help? Email <a href="mailto:hello@adventureseunice.com" style="color:#7A4A1C">hello@adventureseunice.com</a> with the email address you used to pay.</p></div>
+
+<div id="ready" hidden>
+  <p id="intro"></p>
+  <ul class="dl-files" id="files"></ul>
+  <label class="dl-consent" id="consentBox"><input type="checkbox" id="consent"><span id="consentText">I want immediate access to my purchase, and I understand that I lose my 14-day right to cancel once the download starts.</span></label>
+  <button class="dl-btn" id="go" disabled>Start my download</button>
+  <p class="dl-msg" id="msg" role="status" aria-live="polite"></p>
+  <p class="dl-small" id="tip" hidden>Tip: the planner is fillable in a free PDF reader such as Adobe Acrobat Reader. You can also print it.</p>
+
+  <div class="dl-cancel" id="cancelArea" hidden>
+    <h2>Changed your mind?</h2>
+    <p>You can cancel within 14 days of purchase, as long as you haven&rsquo;t started the download.</p>
+    <button class="dl-btn alt small" id="cancel1">Cancel my purchase</button>
+    <div id="cancelStep2" hidden>
+      <p style="margin-top:16px"><strong>Cancel this purchase?</strong> You&rsquo;ll get a full refund to the card you paid with within 14 days, and this download page will stop working.</p>
+      <div class="dl-row"><button class="dl-btn small" id="cancel2">Confirm cancellation</button><button class="dl-btn alt small" id="keep">Keep my purchase</button></div>
+      <p class="dl-msg" id="cmsg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</div>
+
+<div id="done" hidden>
+  <p id="doneText"></p>
+  <p class="dl-small">Order reference <span id="ref"></span>. Questions: <a href="mailto:hello@adventureseunice.com" style="color:#7A4A1C">hello@adventureseunice.com</a></p>
+</div>
+<p class="dl-small" style="margin-top:22px"><a href="/terms-of-sale/" style="color:#7A4A1C">Digital Product Terms of Sale</a></p>
+</div></div></div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), P={p:q.get('p')||'',s:q.get('s')||'',t:q.get('t')||''};
+  var $=function(id){return document.getElementById(id)};
+  function show(id){['err','ready','done'].forEach(function(x){$(x).hidden=(x!==id)})}
+  function fail(t){$('h').textContent='Something isn\u2019t right.';$('errText').textContent=t;show('err')}
+  function post(path,body){return fetch(path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(Object.assign({},P,body))}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'Something went wrong.');return j})})}
+  var order;
+  function fileRow(f,url){var li=document.createElement('li');var s=document.createElement('span');s.textContent=f.label;li.appendChild(s);if(url){var a=document.createElement('a');a.className='dl-btn small';a.href=url;a.textContent='Download';a.setAttribute('download','');li.appendChild(a)}return li}
+  function renderFiles(urls){var ul=$('files');ul.innerHTML='';order.files.forEach(function(f){ul.appendChild(fileRow(f,urls&&urls[f.key]))})}
+  function unlock(){
+    $('go').disabled=true;$('msg').textContent='Preparing your files\u2026';
+    post('/api/consent',{consent:true}).then(function(j){
+      var urls={};j.files.forEach(function(f){urls[f.key]=f.url});renderFiles(urls);
+      $('consentBox').hidden=true;$('go').hidden=true;$('cancelArea').hidden=true;
+      $('msg').textContent='Your download links are ready. They stay active for 10 minutes; reload this page any time for fresh ones.';
+      if(order.files.length===1){location.href=j.files[0].url}
+    }).catch(function(e){$('msg').textContent=e.message;$('go').disabled=!$('consent').checked})
+  }
+  if(!P.p||!P.s||!P.t){fail('This page needs the link from your order email. Please open it from that email.');return}
+  fetch('/api/order?'+new URLSearchParams(P)).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'Something went wrong.');return j})}).then(function(j){
+    order=j;$('title').textContent=j.title;$('ref').textContent=j.reference;
+    if(j.state==='cancelled'){$('h').textContent='This order was cancelled.';$('doneText').textContent='We received your cancellation and your refund is on its way to the card you paid with. The download is no longer available.';show('done');return}
+    $('h').textContent=j.plural?'Your files are ready.':'Your '+j.noun+' is ready.';
+    renderFiles(null);show('ready');$('tip').hidden=!j.files.some(function(f){return f.key==='planner'});
+    if(j.state==='downloaded'){$('intro').textContent='Welcome back. You already confirmed immediate access, so you can download again below.';$('consentBox').hidden=true;$('go').hidden=true;unlock();return}
+    $('intro').textContent='Tick the box below to start your download.';
+    $('cancelArea').hidden=!j.canCancel;
+  }).catch(function(e){fail(e.message)});
+  $('consent').addEventListener('change',function(){$('go').disabled=!this.checked});
+  $('go').addEventListener('click',function(){if($('consent').checked)unlock()});
+  $('cancel1').addEventListener('click',function(){$('cancelStep2').hidden=false;$('cancel1').hidden=true});
+  $('keep').addEventListener('click',function(){$('cancelStep2').hidden=true;$('cancel1').hidden=false;$('cmsg').textContent=''});
+  $('cancel2').addEventListener('click',function(){
+    $('cancel2').disabled=true;$('cmsg').textContent='Sending your cancellation\u2026';
+    post('/api/cancel',{confirm:true}).then(function(){
+      $('h').textContent='Your cancellation is received.';
+      $('doneText').textContent='We\u2019ve emailed you a confirmation with the date and time. Your full refund will reach the card you paid with within 14 days.';show('done')
+    }).catch(function(e){$('cmsg').textContent=e.message;$('cancel2').disabled=false})
+  });
+})();
+</script>
+<!-- shared footer -->
+<footer class="tae-footer"><div class="tae-fwrap"><div class="tae-frow"><div class="tae-fbrand"><span class="tae-b1">TRAVEL ADVENTURES</span><span class="tae-tag">EXPLORE MORE. EXPERIENCE MORE.</span></div><div class="tae-fcols"><div><span class="tae-fh">EXPLORE</span><a href="/#weekends">52 Weekends</a><a href="/deals.html">Travel deals</a><a href="/#destinations">Destinations</a><a href="/#letter">Launch list</a></div><div><span class="tae-fh">LEGAL</span><a href="/terms-of-sale/">Digital Product Terms of Sale</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/#disclosure">Affiliate Disclosure</a></div></div></div><p>Some links on this site are affiliate links. If you book through them, I may earn a commission at no extra cost to you. Prices, dates and availability can change, so check them with the provider before you book.</p><p class="tae-small">&copy; 2026 Travel Adventures by Eunice, a brand of Rosado Management Solutions Inc., 30 N Gould St, Suite R, Sheridan, WY 82801, USA. Digital guides and planners are sold by Rosado Agency LLC.</p></div></footer>
+</body>
+</html>
