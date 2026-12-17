@@ -161,6 +161,9 @@ export function verifyStripeSignature(rawBody, header) {
 
 /** Loads and checks an order from the download-page parameters. */
 export async function loadOrder(q) {
+  if (!env("GUIDE_LINK_SECRET") || !env("STRIPE_SECRET_KEY")) {
+    return { error: "Downloads aren't switched on yet. Please try again shortly.", status: 503 };
+  }
   const product = getProduct(q.p);
   if (!product || !checkDownloadToken(q.p, q.s, q.t)) return { error: "This download link isn't valid.", status: 403 };
   const session = await getPaidSession(q.s);
