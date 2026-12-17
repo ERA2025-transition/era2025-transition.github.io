@@ -91,7 +91,7 @@ body{margin:0;font-family:Montserrat,sans-serif;color:#001626;background:#F4EEE6
   }
   if(!P.p||!P.s||!P.t){fail('This page needs the link from your order email. Please open it from that email.');return}
   fetch('/api/order?'+new URLSearchParams(P)).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'Something went wrong.');return j})}).then(function(j){
-    order=j;$('title').textContent=j.title;$('ref').textContent=j.reference;
+    order=j;$('title').textContent=j.title;$('ref').textContent=j.reference;try{var PR={'winter-guide':7.99,'winter-planner':3.99,'winter-bundle':9.99},v=PR[P.p],k='tae_purchase_'+j.reference;if(v&&j.state!=='cancelled'&&typeof gtag==='function'&&!localStorage.getItem(k)&&(JSON.parse(localStorage.getItem('tae_consent')||'{}').v==='granted')){gtag('event','purchase',{transaction_id:j.reference,currency:'EUR',value:v,items:[{item_id:P.p,item_name:j.title,price:v,quantity:1}]});localStorage.setItem(k,'1')}}catch(e){}
     if(j.state==='cancelled'){$('h').textContent='This order was cancelled.';$('doneText').textContent='We received your cancellation and your refund is on its way to the card you paid with. The download is no longer available.';show('done');return}
     $('h').textContent=j.plural?'Your files are ready.':'Your '+j.noun+' is ready.';
     renderFiles(null);show('ready');$('tip').hidden=!j.files.some(function(f){return f.key==='planner'});
