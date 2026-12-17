@@ -19,7 +19,7 @@
       var body=new URLSearchParams();
       new FormData(form).forEach(function(v,k){ if(v!==''||k==='email_address_check') body.append(k,v); });
       var posted=false;
-      var done=function(){ var b=form.querySelector('button[type=submit]'); if(b){b.disabled=true;b.textContent='Check your inbox';} say('Almost there. Check your inbox and click the link to confirm your place on the 52 Weekends launch list.'); };
+      var done=function(){ var b=form.querySelector('button[type=submit]'); if(b){b.disabled=true;b.textContent='Check your inbox';} say(form.getAttribute('data-msg')||'Almost there. Check your inbox and click the link to confirm your place on the 52 Weekends launch list.'); };
       var go=function(){ if(posted) return; posted=true; fetch(form.getAttribute('action'),{method:'POST',mode:'no-cors',body:body}).then(done,done); };
       if(typeof gtag==='function'){
         gtag('event','sign_up',{method:'52weekends_'+src});
