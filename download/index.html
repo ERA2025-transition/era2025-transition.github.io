@@ -85,6 +85,7 @@ body{margin:0;font-family:Montserrat,sans-serif;color:#001626;background:#F4EEE6
     post('/api/consent',{consent:true}).then(function(j){
       var urls={};j.files.forEach(function(f){urls[f.key]=f.url});renderFiles(urls);
       $('consentBox').hidden=true;$('go').hidden=true;$('cancelArea').hidden=true;
+      $('intro').textContent=order.files.length===1?'Your download has started. If it doesn\u2019t, use the button below.':'Your files are unlocked. Download each one below.';
       $('msg').textContent='Your download links are ready. They stay active for 10 minutes; reload this page any time for fresh ones.';
       if(order.files.length===1){location.href=j.files[0].url}
     }).catch(function(e){$('msg').textContent=e.message;$('go').disabled=!$('consent').checked})
