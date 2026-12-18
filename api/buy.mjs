@@ -1,4 +1,4 @@
-import { getProduct, linkFor } from "./_lib/guides.mjs";
+import { env, getProduct, linkFor } from "./_lib/guides.mjs";
 
 /**
  * The only buy link we share: /api/buy?p=winter-guide&utm_source=...&utm_content=...
@@ -8,6 +8,9 @@ import { getProduct, linkFor } from "./_lib/guides.mjs";
  */
 export function GET(request) {
   const url = new URL(request.url);
+  // Server-side release control: no checkout until SALES_OPEN is "true" in Vercel.
+  // Set it only after Eunice approves the commercial launch.
+  if (env("SALES_OPEN") !== "true") return Response.redirect(new URL("/#boutique", url), 302);
   const product = getProduct(url.searchParams.get("p") ?? "");
   const target = product && linkFor(product).url;
   if (!target) return Response.redirect(new URL("/#boutique", url), 302);
