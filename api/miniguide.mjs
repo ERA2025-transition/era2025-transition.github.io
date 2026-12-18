@@ -86,7 +86,7 @@ export async function GET(request) {
   }
   const w = url.searchParams.get("w") === "1" ? 1 : 0;
   const s = url.searchParams.get("s") ?? "";
-  const page = new URL("/free/winter-escapes/?confirmed=miniguide", url);
+  const page = new URL(`/free/winter-escapes/?confirmed=miniguide&w=${w}`, url);
   if (!EMAIL_RE.test(email) || !env("GUIDE_LINK_SECRET") || !same(s, sig(email, w))) {
     return Response.redirect(new URL("/winter-escapes/", url).toString(), 302);
   }
