@@ -72,8 +72,8 @@
     '#tae-cc a{color:#D4A26A;text-decoration:underline}' +
     '#tae-cc .b{display:flex;gap:10px;flex:0 0 auto}' +
     '#tae-cc button{font:600 13px Montserrat,Arial,sans-serif;letter-spacing:.06em;min-width:118px;padding:12px 18px;border-radius:999px;' +
-    'cursor:pointer;border:1px solid #A96D30;background:#A96D30;color:#FFFFFF}' +
-    '#tae-cc button:hover{background:#C8894A;border-color:#C8894A}' +
+    'cursor:pointer;border:1px solid #D4A26A;background:#7A4A1C;color:#FFFFFF}' +
+    '#tae-cc button:hover{background:#93592A;border-color:#D4A26A}' +
     '#tae-cc button:focus-visible{outline:2px solid #F4EEE6;outline-offset:2px}' +
     '@media(max-width:520px){#tae-cc{left:10px;right:10px;bottom:10px;padding:18px}#tae-cc .b{width:100%}#tae-cc button{flex:1}}';
 
