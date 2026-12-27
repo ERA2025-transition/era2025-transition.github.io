@@ -153,6 +153,14 @@
         <input type="hidden" name="locale" value="en">
         <input type="hidden" name="html_type" value="simple">
 
+        <!-- Attribution. Each stays disabled unless the query string fills it,
+             so a direct visit never posts a blank over good data. -->
+        <input type="hidden" name="UTM_SOURCE" id="UTM_SOURCE" disabled>
+        <input type="hidden" name="UTM_MEDIUM" id="UTM_MEDIUM" disabled>
+        <input type="hidden" name="UTM_CAMPAIGN" id="UTM_CAMPAIGN" disabled>
+        <input type="hidden" name="UTM_CONTENT" id="UTM_CONTENT" disabled>
+        <input type="hidden" name="LEAD_DAY" id="LEAD_DAY" disabled>
+
         <button class="btn btn-wide" type="submit">Send me the checklist</button>
       </form>
       <p class="finePrint">Free. One page you can print or save to your phone. No spam.</p>
@@ -213,6 +221,27 @@
     form.parentNode.insertBefore(note, form.nextSibling);
     form.addEventListener('submit', function(e){ e.preventDefault(); });
     return;                       // no gtag event, no phantom leads
+  }
+
+  // Carry the campaign that brought them here through to Brevo, so a confirmed
+  // subscriber can be traced back to the pin or post that earned them.
+  var params = new URLSearchParams(window.location.search);
+  var map = { UTM_SOURCE:'utm_source', UTM_MEDIUM:'utm_medium',
+              UTM_CAMPAIGN:'utm_campaign', UTM_CONTENT:'utm_content' };
+  Object.keys(map).forEach(function(fieldId){
+    var value = params.get(map[fieldId]);
+    if(value && value.trim() !== ''){
+      var el = document.getElementById(fieldId);
+      if(el){ el.value = value.trim().slice(0,100); el.disabled = false; }
+    }
+  });
+
+  var d = new Date();
+  var ld = document.getElementById('LEAD_DAY');
+  if(ld){
+    ld.value = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0')
+             + '-' + String(d.getDate()).padStart(2,'0');
+    ld.disabled = false;
   }
 
   var sent = false;
