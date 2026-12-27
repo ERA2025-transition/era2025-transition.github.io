@@ -224,11 +224,13 @@
     sent = true;
     if(typeof gtag === 'function'){
       e.preventDefault();
+      var done = false;
+      var go = function(){ if(done) return; done = true; form.submit(); };
       gtag('event','generate_lead',{
         method:'schengen_checklist_lp', currency:'USD', value:0,
-        event_callback: function(){ form.submit(); }
+        event_callback: go
       });
-      setTimeout(function(){ form.submit(); }, 800);
+      setTimeout(go, 800);
     }
   });
 })();
